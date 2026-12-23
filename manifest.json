@@ -1,25 +1,38 @@
 {
-  "name": "Waetuo — Hydration Tracker & Daily Water Companion",
+  "id": "./",
+  "name": "Waetuo — Hydration Tracker",
   "short_name": "Waetuo",
   "description": "Teman hidrasi harian untuk memantau air mineral, minuman non-air, gula, kafein, dan progres minum.",
-  "start_url": "./",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#F1F5F9",
+  "background_color": "#E8FAF6",
   "theme_color": "#0D6E8E",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
